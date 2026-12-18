@@ -1,7 +1,351 @@
 {
-  "updated": "2026-12-17",
-  "from": "2026-11-18",
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
   "jobs": [
+    {
+      "id": 1213246,
+      "title": "市场专员（非营销）",
+      "company": "南京世和基因",
+      "brand": "南京世和基因",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jn50tqeWlz1s58Q91nsTt8.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.hotjob.cn/wt/geneseeq/web/index?brandCode=1&recruitType=1#postId=198501",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "临床医学",
+        "药学",
+        "医学检验技术"
+      ],
+      "graduation_requirement": "2027届海内外应届硕士及以上毕业生，分子生物学、遗传学、医学检验、药学、临床医学等相关专业；",
+      "major_requirement": "2027届海内外应届硕士及以上毕业生，分子生物学、遗传学、医学检验、药学、临床医学等相关专业；\n生命科学类、医学专业",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "公文书面写作",
+        "沟通能力",
+        "英文专业文献阅读、翻译"
+      ],
+      "posted_at": "2026-12-17T05:28:10",
+      "first_seen_at": "2026-12-17T19:08:45.863396",
+      "last_seen_at": "2026-12-17T19:10:39.343162"
+    },
+    {
+      "id": 1213820,
+      "title": "2027校招-产品营销管培生（洗护）",
+      "company": "白贝壳",
+      "brand": "白贝壳",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46OcKO2JRAry1QJOtF13DKP.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://babycare.zhiye.com/campus/detail?jobAdId=6cf66f17-244c-45e9-b433-70bef0d76909",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "广告学",
+        "传播学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "2027校招-产品营销管培生（洗护）",
+      "major_requirement": "本科及以上学历，市场营销、广告学、传播学、工商管理等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "Excel、PPT等办公软件"
+      ],
+      "posted_at": "2026-12-17T05:25:22",
+      "first_seen_at": "2026-12-17T19:26:26.430173",
+      "last_seen_at": "2026-12-17T19:27:13.844738"
+    },
+    {
+      "id": 1214057,
+      "title": "市场拓展(J10341)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231815224351528816",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "传播学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "市场营销/工商管理/经济学/传播学相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场拓展全流程",
+        "独立策划并执行市场活动",
+        "撰写商业合作方案及行业分析报告",
+        "沟通协调能力",
+        "跨部门协作意识",
+        "资源整合能力",
+        "数据分析能力",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-17T05:16:12",
+      "first_seen_at": "2026-12-17T19:45:14.262866",
+      "last_seen_at": "2026-12-17T19:46:24.219785"
+    },
+    {
+      "id": 1214099,
+      "title": "市场拓展(J10340)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231814145744312176",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "传播学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，市场营销/工商管理/经济学/传播学相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场拓展全流程",
+        "独立策划并执行市场活动",
+        "撰写商业合作方案及行业分析报告",
+        "沟通协调能力",
+        "资源整合能力",
+        "基础的数据分析能力",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-17T05:05:19",
+      "first_seen_at": "2026-12-17T19:45:14.262866",
+      "last_seen_at": "2026-12-17T19:57:45.973733"
+    },
+    {
+      "id": 1213162,
+      "title": "市场营销管理（27届本科及以上）(J11145)",
+      "company": "南方水泥有限公司",
+      "brand": "南方水泥",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231802637983422314",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "市场营销"
+      ],
+      "graduation_requirement": "市场营销管理（27届本科及以上）",
+      "major_requirement": "市场营销、经济类或水泥等相关专业，研究生学历可适当放宽专业限制",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5500,
+      "salary_max": 7500,
+      "skills": [
+        "市场营销理论基础",
+        "互联网营销",
+        "新媒体运营",
+        "主流社交媒体平台运作机制",
+        "数据分析能力",
+        "Office办公软件（Excel、PPT等）",
+        "文案撰写与审美能力"
+      ],
+      "posted_at": "2026-12-17T03:12:05",
+      "first_seen_at": "2026-12-17T19:05:48.169724",
+      "last_seen_at": "2026-12-17T20:44:36.483525"
+    },
+    {
+      "id": 1214624,
+      "title": "Assistant Marketing Officer (Live team) - Welcome Fresh Graduates",
+      "company": "香港科技探索",
+      "brand": "香港科技探索",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://applynow.net.au/jobs/HKTV173-assistant-marketing-officer-live-team-welcome-fresh-graduates",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "活动策划执行",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "Fresh graduates are welcome; hands-on experience in video shooting or live broadcast operations is preferred",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "Fresh graduates are welcome; hands-on experience in video shooting or live broadcast operations is preferred",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "problem-solving",
+        "communication skills",
+        "social media and short videos"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-17T20:46:32.781768",
+      "last_seen_at": "2026-12-17T20:49:30.410221"
+    },
     {
       "id": 1212916,
       "title": "新品上市专员",
@@ -67,7 +411,7 @@
       ],
       "posted_at": "2026-12-16T07:16:28",
       "first_seen_at": "2026-12-16T22:09:07.811308",
-      "last_seen_at": "2026-12-16T22:10:56.472735"
+      "last_seen_at": "2026-12-17T22:06:47.240751"
     },
     {
       "id": 1211500,
@@ -131,7 +475,7 @@
       ],
       "posted_at": "2026-12-16T00:28:34.870000",
       "first_seen_at": "2026-12-16T19:25:27.986326",
-      "last_seen_at": "2026-12-16T19:27:01.358155"
+      "last_seen_at": "2026-12-17T19:24:43.069863"
     },
     {
       "id": 1208552,
@@ -192,7 +536,7 @@
       ],
       "posted_at": "2026-12-15T10:41:32",
       "first_seen_at": "2026-12-15T19:01:17.898807",
-      "last_seen_at": "2026-12-16T19:01:02.011210"
+      "last_seen_at": "2026-12-17T19:01:03.049807"
     },
     {
       "id": 1210819,
@@ -250,7 +594,7 @@
       ],
       "posted_at": "2026-12-15T08:29:48",
       "first_seen_at": "2026-12-15T21:56:22.809625",
-      "last_seen_at": "2026-12-16T21:46:33.986683"
+      "last_seen_at": "2026-12-17T21:42:39.104800"
     },
     {
       "id": 1206982,
@@ -308,7 +652,7 @@
       ],
       "posted_at": "2026-12-14T10:56:18",
       "first_seen_at": "2026-12-14T19:36:53.260021",
-      "last_seen_at": "2026-12-16T19:36:59.461500"
+      "last_seen_at": "2026-12-17T19:36:23.530300"
     },
     {
       "id": 1208040,
@@ -357,7 +701,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1204617,
@@ -412,7 +756,7 @@
       ],
       "posted_at": "2026-12-11T12:26:40",
       "first_seen_at": "2026-12-11T19:58:36.033231",
-      "last_seen_at": "2026-12-16T19:38:26.240900"
+      "last_seen_at": "2026-12-17T19:35:55.981662"
     },
     {
       "id": 1205866,
@@ -472,7 +816,7 @@
       ],
       "posted_at": "2026-12-11T08:15:54",
       "first_seen_at": "2026-12-12T06:06:23.785885",
-      "last_seen_at": "2026-12-16T22:06:20.030982"
+      "last_seen_at": "2026-12-17T22:00:21.588000"
     },
     {
       "id": 1205299,
@@ -538,7 +882,7 @@
       ],
       "posted_at": "2026-12-11T02:06:45",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1204113,
@@ -589,7 +933,7 @@
       ],
       "posted_at": "2026-12-11T01:17:00",
       "first_seen_at": "2026-12-11T19:19:44.846137",
-      "last_seen_at": "2026-12-16T19:15:11.713225"
+      "last_seen_at": "2026-12-17T19:15:08.778784"
     },
     {
       "id": 1202828,
@@ -674,7 +1018,7 @@
       ],
       "posted_at": "2026-12-10T06:45:52",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1202834,
@@ -757,7 +1101,7 @@
       ],
       "posted_at": "2026-12-10T06:31:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1203603,
@@ -816,7 +1160,7 @@
       ],
       "posted_at": "2026-12-10T06:14:49",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-16T19:47:15.056500"
+      "last_seen_at": "2026-12-17T19:46:44.103290"
     },
     {
       "id": 1202118,
@@ -883,7 +1227,7 @@
       ],
       "posted_at": "2026-12-10T01:47:18.386000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-16T19:33:56.499109"
+      "last_seen_at": "2026-12-17T19:33:19.761820"
     },
     {
       "id": 1202116,
@@ -950,7 +1294,7 @@
       ],
       "posted_at": "2026-12-10T01:47:18.386000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-16T19:33:41.046101"
+      "last_seen_at": "2026-12-17T19:33:03.878457"
     },
     {
       "id": 1205504,
@@ -1013,7 +1357,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T21:24:57.269338",
-      "last_seen_at": "2026-12-16T21:00:40.709913"
+      "last_seen_at": "2026-12-17T20:03:15.765066"
     },
     {
       "id": 1202925,
@@ -1062,7 +1406,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1198723,
@@ -1117,7 +1461,7 @@
       ],
       "posted_at": "2026-12-09T07:57:27",
       "first_seen_at": "2026-12-09T19:01:11.230689",
-      "last_seen_at": "2026-12-16T19:01:15.525937"
+      "last_seen_at": "2026-12-17T19:01:15.110452"
     },
     {
       "id": 1200592,
@@ -1173,7 +1517,7 @@
       ],
       "posted_at": "2026-12-09T06:48:12",
       "first_seen_at": "2026-12-09T20:46:44.072575",
-      "last_seen_at": "2026-12-16T19:47:15.056500"
+      "last_seen_at": "2026-12-17T19:46:44.103290"
     },
     {
       "id": 1200889,
@@ -1234,7 +1578,7 @@
       ],
       "posted_at": "2026-12-09T04:08:37",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1199885,
@@ -1288,7 +1632,7 @@
       ],
       "posted_at": "2026-12-08T08:14:00",
       "first_seen_at": "2026-12-09T19:58:55.902216",
-      "last_seen_at": "2026-12-16T19:38:26.240900"
+      "last_seen_at": "2026-12-17T19:35:55.981662"
     },
     {
       "id": 1193908,
@@ -1346,7 +1690,7 @@
       ],
       "posted_at": "2026-12-05T01:00:25",
       "first_seen_at": "2026-12-05T19:55:26.857831",
-      "last_seen_at": "2026-12-16T20:05:19.492707"
+      "last_seen_at": "2026-12-17T20:06:42.486005"
     },
     {
       "id": 1192813,
@@ -1403,7 +1747,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1192549,
@@ -1457,7 +1801,7 @@
       ],
       "posted_at": "2026-12-04T04:05:22",
       "first_seen_at": "2026-12-04T20:14:57.095234",
-      "last_seen_at": "2026-12-16T19:38:26.240900"
+      "last_seen_at": "2026-12-17T19:35:55.981662"
     },
     {
       "id": 1211268,
@@ -1508,7 +1852,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-16T19:15:11.713225",
-      "last_seen_at": "2026-12-16T19:17:19.156142"
+      "last_seen_at": "2026-12-17T19:15:08.778784"
     },
     {
       "id": 1191995,
@@ -1563,7 +1907,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:19:58.470650",
-      "last_seen_at": "2026-12-16T21:40:48.465822"
+      "last_seen_at": "2026-12-17T19:15:08.778784"
     },
     {
       "id": 1188886,
@@ -1619,7 +1963,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1185569,
@@ -1679,7 +2023,7 @@
       ],
       "posted_at": "2026-12-03T06:30:01",
       "first_seen_at": "2026-12-03T16:28:51.150657",
-      "last_seen_at": "2026-12-16T19:27:06.936463"
+      "last_seen_at": "2026-12-17T19:26:26.430173"
     },
     {
       "id": 1185941,
@@ -1735,7 +2079,7 @@
       ],
       "posted_at": "2026-12-03T05:22:36",
       "first_seen_at": "2026-12-03T16:32:29.075253",
-      "last_seen_at": "2026-12-16T19:51:18.648544"
+      "last_seen_at": "2026-12-17T19:50:41.958179"
     },
     {
       "id": 1192105,
@@ -1791,7 +2135,7 @@
       ],
       "posted_at": "2026-12-03T00:59:07.884000",
       "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-16T19:19:02.343154"
+      "last_seen_at": "2026-12-17T19:18:58.724229"
     },
     {
       "id": 1189021,
@@ -1848,7 +2192,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1187485,
@@ -1901,7 +2245,7 @@
       ],
       "posted_at": "2026-12-02T04:11:18",
       "first_seen_at": "2026-12-03T17:38:44.122068",
-      "last_seen_at": "2026-12-16T20:50:41.838152"
+      "last_seen_at": "2026-12-17T20:44:40.950367"
     },
     {
       "id": 1190349,
@@ -1910,7 +2254,7 @@
       "brand": "良福制药",
       "company_logo_url": null,
       "company_tags": [],
-      "url": "https://liangfu.zhiye.com/campus/detail?jobAdId=77f749a0-f45d-4290-be41-db5a15b5efdb",
+      "url": "https://liangfu.zhiye.com/social/detail?jobAdId=77f749a0-f45d-4290-be41-db5a15b5efdb",
       "status": "open",
       "cities": [
         "上海"
@@ -1953,7 +2297,7 @@
       ],
       "posted_at": "2026-12-02T03:49:44",
       "first_seen_at": "2026-12-03T18:47:45.702384",
-      "last_seen_at": "2026-12-16T21:50:38.339633"
+      "last_seen_at": "2026-12-17T21:46:55.402252"
     },
     {
       "id": 1188920,
@@ -2005,7 +2349,7 @@
       ],
       "posted_at": "2026-12-02T02:04:06",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1187029,
@@ -2065,7 +2409,7 @@
       ],
       "posted_at": "2026-12-01T03:19:51",
       "first_seen_at": "2026-12-03T17:15:57.154312",
-      "last_seen_at": "2026-12-16T19:38:26.240900"
+      "last_seen_at": "2026-12-17T19:35:55.981662"
     },
     {
       "id": 1186219,
@@ -2126,7 +2470,7 @@
       ],
       "posted_at": "2026-12-01T01:44:57.127000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-16T19:25:11.377133"
+      "last_seen_at": "2026-12-17T19:24:28.609761"
     },
     {
       "id": 1186439,
@@ -2184,7 +2528,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:47:45.980463",
-      "last_seen_at": "2026-12-16T19:29:11.640761"
+      "last_seen_at": "2026-12-17T19:28:31.850041"
     },
     {
       "id": 1183080,
@@ -2245,7 +2589,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-11-30T21:31:13.408612",
-      "last_seen_at": "2026-12-16T19:29:14.692195"
+      "last_seen_at": "2026-12-17T19:28:34.960284"
     },
     {
       "id": 1180419,
@@ -2304,7 +2648,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1201098,
@@ -2358,7 +2702,7 @@
       ],
       "posted_at": "2026-11-30T21:18:49",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-16T21:08:20.566374"
+      "last_seen_at": "2026-12-17T19:26:55.429828"
     },
     {
       "id": 1187184,
@@ -2420,7 +2764,7 @@
       ],
       "posted_at": "2026-11-30T17:46:00",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-16T19:54:57.405156"
+      "last_seen_at": "2026-12-17T19:24:21.031449"
     },
     {
       "id": 1188708,
@@ -2475,7 +2819,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1188614,
@@ -2526,7 +2870,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1182763,
@@ -2576,7 +2920,7 @@
       "skills": [],
       "posted_at": "2026-11-30T15:49:43",
       "first_seen_at": "2026-11-30T21:11:30.078273",
-      "last_seen_at": "2026-12-16T19:01:02.483979"
+      "last_seen_at": "2026-12-17T19:01:02.466018"
     },
     {
       "id": 1183530,
@@ -2635,7 +2979,7 @@
       ],
       "posted_at": "2026-11-30T15:41:47",
       "first_seen_at": "2026-11-30T22:26:59.393407",
-      "last_seen_at": "2026-12-16T20:01:03.228958"
+      "last_seen_at": "2026-12-17T20:02:32.343034"
     },
     {
       "id": 1180502,
@@ -2707,7 +3051,7 @@
       ],
       "posted_at": "2026-11-30T15:34:34",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1182636,
@@ -2765,7 +3109,7 @@
       ],
       "posted_at": "2026-11-30T15:00:54",
       "first_seen_at": "2026-11-30T21:03:57.866177",
-      "last_seen_at": "2026-12-16T19:38:26.240900"
+      "last_seen_at": "2026-12-17T19:35:55.981662"
     },
     {
       "id": 1177148,
@@ -2831,7 +3175,7 @@
       ],
       "posted_at": "2026-11-27T19:40:10",
       "first_seen_at": "2026-11-27T19:11:07.339618",
-      "last_seen_at": "2026-12-16T19:03:01.700778"
+      "last_seen_at": "2026-12-17T19:03:02.671606"
     },
     {
       "id": 1182764,
@@ -2881,7 +3225,7 @@
       "skills": [],
       "posted_at": "2026-11-27T16:42:37",
       "first_seen_at": "2026-11-30T21:11:30.078273",
-      "last_seen_at": "2026-12-16T19:01:02.483979"
+      "last_seen_at": "2026-12-17T19:01:02.466018"
     },
     {
       "id": 1179122,
@@ -2938,7 +3282,7 @@
       ],
       "posted_at": "2026-11-27T15:34:05",
       "first_seen_at": "2026-11-27T22:41:41.606470",
-      "last_seen_at": "2026-12-16T19:43:44.409586"
+      "last_seen_at": "2026-12-17T19:43:36.618458"
     },
     {
       "id": 1176326,
@@ -3002,7 +3346,7 @@
       ],
       "posted_at": "2026-11-26T16:59:42",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-16T20:48:46.872834"
+      "last_seen_at": "2026-12-17T20:42:32.311203"
     },
     {
       "id": 1176327,
@@ -3066,7 +3410,7 @@
       ],
       "posted_at": "2026-11-26T16:58:32",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-16T20:48:46.872834"
+      "last_seen_at": "2026-12-17T20:42:32.311203"
     },
     {
       "id": 1176411,
@@ -3116,7 +3460,7 @@
       ],
       "posted_at": "2026-11-26T11:19:44",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-16T21:58:43.613624"
+      "last_seen_at": "2026-12-17T21:54:45.059161"
     },
     {
       "id": 1172767,
@@ -3170,7 +3514,7 @@
       ],
       "posted_at": "2026-11-25T17:49:34",
       "first_seen_at": "2026-11-25T21:27:41.042077",
-      "last_seen_at": "2026-12-16T21:01:26.550581"
+      "last_seen_at": "2026-12-17T20:56:36.763212"
     },
     {
       "id": 1170467,
@@ -3230,7 +3574,7 @@
       ],
       "posted_at": "2026-11-25T14:45:33",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1172878,
@@ -3288,7 +3632,7 @@
       ],
       "posted_at": "2026-11-25T14:15:10",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-16T20:03:04.642916"
+      "last_seen_at": "2026-12-17T19:59:26.418008"
     },
     {
       "id": 1172252,
@@ -3342,7 +3686,7 @@
       ],
       "posted_at": "2026-11-25T10:04:40",
       "first_seen_at": "2026-11-25T20:34:14.215624",
-      "last_seen_at": "2026-12-16T19:19:01.513028"
+      "last_seen_at": "2026-12-17T19:18:57.511570"
     },
     {
       "id": 1172900,
@@ -3401,7 +3745,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T21:31:58.623906",
-      "last_seen_at": "2026-12-16T19:29:11.640761"
+      "last_seen_at": "2026-12-17T19:28:31.850041"
     },
     {
       "id": 1171735,
@@ -3566,70 +3910,7 @@
       "skills": [],
       "posted_at": "2026-11-24T21:10:38",
       "first_seen_at": "2026-11-24T23:17:36.584390",
-      "last_seen_at": "2026-12-16T22:24:32.815952"
-    },
-    {
-      "id": 1169522,
-      "title": "市场营销岗(J14496)",
-      "company": "北汽汽车金融（杭州）有限公司",
-      "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=b45bea1a-314f-49cf-ae8f-1d7f7f92338f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "经济学",
-        "文学",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "管理学、经济学、文学等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字功底",
-        "内容创作能力",
-        "宣传文案、活动方案的撰写",
-        "营销策划与活动执行能力",
-        "品牌传播、渠道推广、新媒体运营的基本方法",
-        "Excel",
-        "数据整理与效果分析",
-        "Office 办公软件"
-      ],
-      "posted_at": "2026-11-24T20:44:31",
-      "first_seen_at": "2026-11-24T22:23:43.314754",
-      "last_seen_at": "2026-12-16T19:47:15.056500"
+      "last_seen_at": "2026-12-17T22:23:02.993652"
     },
     {
       "id": 1169831,
@@ -3693,48 +3974,7 @@
       ],
       "posted_at": "2026-11-24T15:37:58",
       "first_seen_at": "2026-11-24T23:21:18.274250",
-      "last_seen_at": "2026-12-16T22:04:20.331078"
-    },
-    {
-      "id": 1167876,
-      "title": "国内营销管培生",
-      "company": "上汽集团",
-      "brand": "上汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kH7a2jefP02MMu5T2gdc8O.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://saic-recruit.saicmotor.com/recruit/pc#/position/2081",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "不限",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T15:13:12",
-      "first_seen_at": "2026-11-24T19:37:50.970145",
-      "last_seen_at": "2026-12-16T21:06:20.169583"
+      "last_seen_at": "2026-12-17T22:00:50.081479"
     },
     {
       "id": 1169249,
@@ -3789,7 +4029,7 @@
       ],
       "posted_at": "2026-11-24T15:07:18",
       "first_seen_at": "2026-11-24T21:38:30.572672",
-      "last_seen_at": "2026-12-16T19:25:30.724673"
+      "last_seen_at": "2026-12-17T19:20:52.324039"
     },
     {
       "id": 1168236,
@@ -4468,7 +4708,7 @@
       ],
       "posted_at": "2026-11-23T16:52:17",
       "first_seen_at": "2026-11-23T22:48:02.877881",
-      "last_seen_at": "2026-12-16T21:34:38.104972"
+      "last_seen_at": "2026-12-17T21:30:38.679129"
     },
     {
       "id": 1163500,
@@ -4547,7 +4787,7 @@
       ],
       "posted_at": "2026-11-23T14:40:00",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1166354,
@@ -4630,7 +4870,7 @@
       ],
       "posted_at": "2026-11-23T13:58:16",
       "first_seen_at": "2026-11-23T23:01:12.588480",
-      "last_seen_at": "2026-12-16T20:03:00.741048"
+      "last_seen_at": "2026-12-17T20:04:21.987959"
     },
     {
       "id": 1166140,
@@ -4682,7 +4922,7 @@
       ],
       "posted_at": "2026-11-23T13:52:06",
       "first_seen_at": "2026-11-23T22:09:40.055355",
-      "last_seen_at": "2026-12-16T22:08:25.965145"
+      "last_seen_at": "2026-12-17T22:04:27.671303"
     },
     {
       "id": 1168283,
@@ -4741,7 +4981,7 @@
       "skills": [],
       "posted_at": "2026-11-23T09:33:17",
       "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-16T21:00:23.703930"
+      "last_seen_at": "2026-12-17T20:55:02.152425"
     },
     {
       "id": 1168284,
@@ -4802,7 +5042,7 @@
       ],
       "posted_at": "2026-11-23T09:33:05",
       "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-16T21:00:23.703930"
+      "last_seen_at": "2026-12-17T20:55:02.152425"
     },
     {
       "id": 1163310,
@@ -4860,7 +5100,7 @@
       ],
       "posted_at": "2026-11-23T08:10:53.290000",
       "first_seen_at": "2026-11-23T19:00:18.926095",
-      "last_seen_at": "2026-12-16T19:13:46.237439"
+      "last_seen_at": "2026-12-17T19:11:01.081552"
     },
     {
       "id": 1163499,
@@ -4934,7 +5174,7 @@
       "skills": [],
       "posted_at": "2026-11-23T08:00:00",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1166375,
@@ -4985,7 +5225,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T23:05:12.848963",
-      "last_seen_at": "2026-12-16T21:24:19.229160"
+      "last_seen_at": "2026-12-17T21:22:19.763469"
     },
     {
       "id": 1163245,
@@ -5037,7 +5277,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1160874,
@@ -5086,7 +5326,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-20T21:42:29.871479",
-      "last_seen_at": "2026-12-16T19:25:02.048930"
+      "last_seen_at": "2026-12-17T19:24:21.479461"
     },
     {
       "id": 1161146,
@@ -5141,7 +5381,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T21:55:29.169304",
-      "last_seen_at": "2026-12-16T19:29:11.640761"
+      "last_seen_at": "2026-12-17T19:28:31.850041"
     },
     {
       "id": 1158953,
@@ -5194,7 +5434,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1158256,
@@ -5258,7 +5498,7 @@
       ],
       "posted_at": "2026-11-19T17:52:46",
       "first_seen_at": "2026-11-19T23:20:16.734594",
-      "last_seen_at": "2026-12-16T21:50:46.309986"
+      "last_seen_at": "2026-12-17T21:36:23.247848"
     },
     {
       "id": 1155301,
@@ -5372,7 +5612,7 @@
       ],
       "posted_at": "2026-11-19T00:00:00",
       "first_seen_at": "2026-11-19T20:56:25.869308",
-      "last_seen_at": "2026-12-16T19:05:36.553475"
+      "last_seen_at": "2026-12-17T19:05:37.239927"
     },
     {
       "id": 1156812,
@@ -5433,7 +5673,7 @@
       ],
       "posted_at": "2026-11-19T00:00:00",
       "first_seen_at": "2026-11-19T20:48:39.063404",
-      "last_seen_at": "2026-12-16T19:05:46.698523"
+      "last_seen_at": "2026-12-17T19:05:48.169724"
     },
     {
       "id": 1155128,
@@ -5487,62 +5727,7 @@
       ],
       "posted_at": "2026-11-19T00:00:00",
       "first_seen_at": "2026-11-19T19:00:17.732661",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
-    },
-    {
-      "id": 1154581,
-      "title": "基金投顾营销岗(J11283)",
-      "company": "长江证券",
-      "brand": "长江证券",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cjzq.zhiye.com/campus/detail?jobAdId=b9d697e0-bb13-492b-9f05-c0047b1dc2e8",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "管理学",
-        "市场营销"
-      ],
-      "graduation_requirement": "2027届硕士研究生及以上学历",
-      "major_requirement": "具有经济、金融、市场营销、管理学等领域相关理论知识优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-18T15:44:33",
-      "first_seen_at": "2026-11-18T23:34:42.138879",
-      "last_seen_at": "2026-12-16T20:17:04.747841"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     }
   ]
 }
