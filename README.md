@@ -1,8 +1,8 @@
 # 2027 市场营销校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），共 145 个，每天自动更新。
+最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），共 141 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_marketing_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,10 +50,10 @@
 
 ## 目录
 
-- [市场营销](#市场营销)（95）
+- [市场营销](#市场营销)（92）
 - [公关](#公关)（17）
 - [推广/投放](#推广投放)（15）
-- [调研分析](#调研分析)（9）
+- [调研分析](#调研分析)（8）
 - [政府事务](#政府事务)（7）
 - [广告](#广告)（1）
 - [其他](#其他)（1）
@@ -62,6 +62,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| Renesas Electronics | 2027NCG, Product Marketing Specialist | 深圳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 南京世和基因 | 市场专员（非营销） | 南京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 白贝壳 | 2027校招-产品营销管培生（洗护） | 杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 中外运集装箱运输 | 市场拓展(J10341) | 天津 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
@@ -107,7 +108,7 @@
 | 中青博联整合营销顾问 | 【2027校招】会展客户专员-上海 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 际华集团 | 综合业务岗 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183080.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 广州虹科电子科技 | 技术传播工程师-汽车电子方向(J10047) | 上海、广州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1180419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 思特奇 | 市场岗00160986 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1201098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
+| 思特奇 | 本科-市场助理-00160986 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1201098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 阿里巴巴 | 盒马星管培生（市场/传播方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187184.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 河南省视博电子 | 市场管培生 | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 新华人寿保险股份有限公司金华中心支公司 | 企划岗（国有正式编制） | 金华 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188614.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
@@ -153,10 +154,6 @@
 | 亚太建设科技信息研究院 | 会展策划/会展设计 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1160874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 中青博联整合营销顾问 | 活动项目助理-2027校招-贵阳 | 贵阳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161146.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 四川即联科技服务 | 营销中心管培生 | 南昌 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158953.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 绿源集团控股 | 体验运营师(J11368) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158256.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 中远海运航空货运代理 | 营销策划专员 | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156876.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 中材建设 | 海外市场营销岗 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156812.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 江西航空 | 市场营销 | 南昌 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155128.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 
 ## 公关
 
@@ -204,7 +201,6 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 斯凯孚 | 市场调研专员 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202164.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90) |
 | 中国铁建电气化局集团 | 2027市场营销岗-京燕饭店 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1191685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90) |
 | 抖音集团 | 战略分析师 - 商业化 | 上海、北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1184703.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90) |
 | 天音控股 | 新业务管培生 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90) |
